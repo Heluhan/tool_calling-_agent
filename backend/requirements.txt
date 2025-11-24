@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+langchain
+langchain-deepseek
+wikipedia
+python-dotenv
+langchain-community
+
